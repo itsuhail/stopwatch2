@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script type="module">
+    import { createIcons, icons } from 'lucide';
+    createIcons({ icons });
+  </script>
+</head>
+
+<body class="flex flex-col justify-center items-center h-screen gap-20 bg-black">
+  <div id="clock-screen" class=" p-10 flex flex-col gap-">
+
+     <div class="flex gap-2">
+      <!-- hour part digit2 -->
+      <div  id="hour-digit2"  class="flex flex-col items-center justify-center p-3 gap-1 ">
+      <!-- top part -->
+      <div class="w-16 h-2 bg-red-500" id="t33"></div>
+      <!-- top2ndside -->
+      <div class="flex justify-between w-20">
+        <div class="w-2 h-16 bg-red-500" id="ti33"></div>
+        <div class="w-2 h-16 bg-red-500" id="tr33"></div>
+      </div>
+      <!-- middle of 1st -->
+      <div class="w-16 h-2 bg-red-500" id="m33"></div>
+      <!-- 2nd part -->
+      <!-- lower part -->
+      <div class="flex justify-between w-20">
+        <div class="w-2 h-16 bg-red-500" id="ll33"></div>
+        <div class="w-2 h-16 bg-red-500" id="lr33"></div>
+      </div>
+      <!-- bottom part -->
+      <div class="w-16 h-2 bg-red-500" id="b33"></div>
+    </div>
+      <!-- hour part 1st digit-->
+      <div  id="hour-digit1"  class="flex flex-col items-center justify-center p-3 gap-1 ">
+      <!-- top part -->
+      <div class="w-16 h-2 bg-red-500" id="t3"></div>
+      <!-- top2ndside -->
+      <div class="flex justify-between w-20">
+        <div class="w-2 h-16 bg-red-500" id="ti3"></div>
+        <div class="w-2 h-16 bg-red-500" id="tr3"></div>
+      </div>
+      <!-- middle of 1st -->
+      <div class="w-16 h-2 bg-red-500" id="m3"></div>
+      <!-- 2nd part -->
+      <!-- lower part -->
+      <div class="flex justify-between w-20">
+        <div class="w-2 h-16 bg-red-500" id="ll3"></div>
+        <div class="w-2 h-16 bg-red-500" id="lr3"></div>
+      </div>
+      <!-- bottom part -->
+      <div class="w-16 h-2 bg-red-500" id="b3"></div>
+    </div>
+    
+      <div class="flex flex-col gap-7 my-auto">
+        <span class="w-2 h-2 bg-cyan-500 rounded-full"></span>
+        <span class="w-2 h-2 bg-cyan-500 rounded-full"></span>
+      </div>
+      
+
+      <!-- minut part 2st digit -->
+     <div  id="minute-digit2"  class="flex flex-col items-center justify-center p-3 gap-1 ">
+      <!-- top part -->
+      <div class="w-16 h-2 bg-red-500" id="t22"></div>
+      <!-- top2ndside -->
+      <div class="flex justify-between w-20">
+        <div class="w-2 h-16 bg-red-500" id="ti22"></div>
+        <div class="w-2 h-16 bg-red-500" id="tr22"></div>
+      </div>
+      <!-- middle of 1st -->
+      <div class="w-16 h-2 bg-red-500" id="m22"></div>
+      <!-- 2nd part -->
+      <!-- lower part -->
+      <div class="flex justify-between w-20">
+        <div class="w-2 h-16 bg-red-500" id="ll22"></div>
+        <div class="w-2 h-16 bg-red-500" id="lr22"></div>
+      </div>
+      <!-- bottom part -->
+      <div class="w-16 h-2 bg-red-500" id="b22"></div>
+    </div>
+      <!-- minut part 1st digit -->
+     <div  id="minute-digit1"  class="flex flex-col items-center justify-center p-3 gap-1 ">
+      <!-- top part -->
+      <div class="w-16 h-2 bg-red-500" id="t2"></div>
+      <!-- top2ndside -->
+      <div class="flex justify-between w-20">
+        <div class="w-2 h-16 bg-red-500" id="ti2"></div>
+        <div class="w-2 h-16 bg-red-500" id="tr2"></div>
+      </div>
+      <!-- middle of 1st -->
+      <div class="w-16 h-2 bg-red-500" id="m2"></div>
+      <!-- 2nd part -->
+      <!-- lower part -->
+      <div class="flex justify-between w-20">
+        <div class="w-2 h-16 bg-red-500" id="ll2"></div>
+        <div class="w-2 h-16 bg-red-500" id="lr2"></div>
+      </div>
+      <!-- bottom part -->
+      <div class="w-16 h-2 bg-red-500" id="b2"></div>
+    </div>
+    <div class="flex flex-col gap-7 my-auto">
+      <span class="w-2 h-2 bg-cyan-500 rounded-full"></span>
+      <span class="w-2 h-2 bg-cyan-500 rounded-full"></span>
+    </div> 
+<!-- seconds part -->
+    <div id="second-digit2" class="flex flex-col items-center justify-center p-3 gap-1 ">
+      <!-- top part -->
+      <div class="w-16 h-2 bg-red-500 " id="ts1"></div>
+      <!-- top2ndside -->
+      <div class="flex justify-between w-20">
+        <div class="w-2 h-16 bg-red-500" id="tis2"></div>
+        <div class="w-2 h-16 bg-red-500" id="trs3"></div>
+      </div>
+      <!-- middle of 1st -->
+      <div class="w-16 h-2 bg-red-500" id="ms4"></div>
+      <!-- 2nd part -->
+      <!-- lower part -->
+      <div class="flex justify-between w-20">
+        <div class="w-2 h-16 bg-red-500" id="lls5"></div>
+        <div class="w-2 h-16 bg-red-500" id="lrs6"></div>
+      </div>
+      <!-- bottom part -->
+      <div class="w-16 h-2 bg-red-500" id="bs7"></div>
+    </div>
+    <div id="second-digit1" class="flex flex-col items-center justify-center p-3 gap-1 ">
+      <!-- top part -->
+      <div class="w-16 h-2 bg-red-500" id="t"></div>
+      <!-- top2ndside -->
+      <div class="flex justify-between w-20">
+        <div class="w-2 h-16 bg-red-500" id="ti"></div>
+        <div class="w-2 h-16 bg-red-500" id="tr"></div>
+      </div>
+      <!-- middle of 1st -->
+      <div class="w-16 h-2 bg-red-500" id="m"></div>
+      <!-- 2nd part -->
+      <!-- lower part -->
+      <div class="flex justify-between w-20">
+        <div class="w-2 h-16 bg-red-500" id="ll"></div>
+        <div class="w-2 h-16 bg-red-500" id="lr"></div>
+      </div>
+      <!-- bottom part -->
+      <div class="w-16 h-2 bg-red-500" id="b"></div>
+    </div>
+    
+     
+   
+  </div>
+    <div class="flex gap-3 justify-center items-center mt-4 gap-3">
+      <button id="on" class="bg-green-400 p-3 w-35 rounded-full h-10 gap-1 cursor-pointer hover:text-white hover:bg-cyan-300 flex items-center transition duration-400"><span class="mx-auto "><i data-lucide="power" class="green rounded-full"></i></span>ON</button>
+      <button id="off" class="bg-red-400 p-3 w-35 rounded-full h-10  gap-1 cursor-pointer hover:text-white hover:bg-cyan-300 flex items-center transition duration-100"><span class="mx-auto" class="red"><i data-lucide="power-off" class="red rounded-full"></i></span>STOP</button>
+      <button id="reset" class="bg-yellow-400 p-3 w-35 rounded-full h-10  gap-1 cursor-pointer hover:text-white hover:bg-cyan-300 flex items-center transition duration-400"><span class="mx-auto" class="yellow"><i data-lucide="timer-reset" class="yellow rounded-full"></i></span>RESET</button>
+    </div>
+
+
+
+  <script src="java.js"></script>
+</body>
+
+</html>

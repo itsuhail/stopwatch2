@@ -1,0 +1,82 @@
+#clock-screen {
+  background: linear-gradient(
+  135deg,
+  #b54a07,
+  #1e1b4b,
+  #42918b
+);
+box-shadow: 0 0 10px #00ffff,
+  0 0 20px #00ffff,
+  0 0 40px #7c3aed,
+  0 0 80px #ff00f7;
+}
+#second-digit1{
+   box-shadow: 0 0 2px #ffbf00,
+  0 0 3px #fbf608,
+  0 0 4px #7c3aed,
+  0 0 8px #ff00f7;
+}
+#second-digit2{
+   box-shadow: 0 0 2px #ffbf00,
+  0 0 3px #fbf608,
+  0 0 4px #7c3aed,
+  0 0 8px #ff00f7;
+}
+#hour-digit1{
+  box-shadow: 0 0 2px #ffbf00,
+  0 0 3px #fbf608,
+  0 0 4px #7c3aed,
+  0 0 8px #ff00f7;
+}
+#hour-digit2{
+  box-shadow: 0 0 2px #ffbf00,
+  0 0 3px #fbf608,
+  0 0 4px #7c3aed,
+  0 0 8px #ff00f7;
+}
+#minute-digit1{
+  box-shadow: 0 0 2px #ffbf00,
+  0 0 3px #fbf608,
+  0 0 4px #7c3aed,
+  0 0 8px #ff00f7;
+}
+#minute-digit2{
+  box-shadow: 0 0 2px #ffbf00,
+  0 0 3px #fbf608,
+  0 0 4px #7c3aed,
+  0 0 8px #ff00f7;
+}
+
+.green{
+  color:rgb(64, 211, 96);
+  filter: brightness(2);
+  filter: drop-shadow(0 0 5px #07e027),
+          drop-shadow(0 0 8px hsl(143, 95%, 50%)),
+          drop-shadow(0 0 20px #0dfd2d);
+  box-shadow: 0 0 2px #ffbf00,
+  0 0 3px #fbf608,
+  0 0 4px #02f13e,
+  0 0 8px #e8d0e8;
+}
+.red{
+  color:red;
+  filter: drop-shadow(0 0 5px red),
+          drop-shadow(0 0 8px red),
+          drop-shadow(0 0 20px red);
+  filter: brightness(2);
+  box-shadow: 0 0 2px #ffbf00,
+  0 0 3px #fbf608,
+  0 0 4px #ed3a49,
+  0 0 8px #d7eaeb;
+}
+.yellow{
+  color:rgba(255, 255, 136, 0.963);
+  filter: drop-shadow(0 0 5px rgb(0, 123, 255)),
+          drop-shadow(0 0 8px yellow),
+          drop-shadow(0 0 20px yellow);
+  
+  box-shadow: 0 0 2px #f7f5f6,
+  0 0 3px #fb08c2,
+  0 0 4px #ed3a49,
+  0 0 15px #f6f4f4;
+}
